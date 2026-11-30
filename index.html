@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>100 Ways to Say Sorry</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 45%,#281544,#090817 68%);color:#fff4ff;font-family:Georgia,serif;display:flex;align-items:center;justify-content:center;overflow:hidden}
+main{width:100%;max-width:520px;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 18px;text-align:center}
+h1{font-size:clamp(19px,5vw,27px);letter-spacing:3px;color:#ffd98a;margin:0 0 22px}
+.orbit{width:min(78vw,330px);aspect-ratio:1;border:2px solid #71489a;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 28px #8e50bb66,inset 0 0 28px #8e50bb33;animation:spin 24s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #b77aff77;border-radius:50%;inset:14px}
+.orbit:after{inset:30px;border-color:#ffd98a77}
+.dot{position:absolute;width:8px;height:8px;border-radius:50%;background:#ffd98a;box-shadow:0 0 12px #ffd98a;left:50%;top:-4px;transform:translateX(-50%)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:counter 24s linear infinite}
+.big{font-size:clamp(32px,9vw,48px);font-weight:bold;letter-spacing:3px;text-shadow:0 0 18px #ff8ccc88}
+.sub{font-style:italic;color:#ff9bd5;font-size:17px;margin-top:8px}
+.count{color:#ffd98a;font:bold 13px Arial;letter-spacing:2px;margin-top:24px}
+.message{min-height:76px;max-width:440px;margin:10px auto 0;font:clamp(16px,4.5vw,20px)/1.5 Arial,sans-serif;padding:0 10px}
+.note{font:italic 13px/1.5 Arial,sans-serif;color:#b9a7d0;margin-top:14px;max-width:390px}
+button{margin-top:18px;border:1px solid #bd8aff;background:#4b2b69;color:white;border-radius:24px;padding:11px 22px;font-size:14px}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes counter{to{transform:rotate(-360deg)}}
+</style></head><body><main>
+<h1>100 WAYS TO SAY SORRY</h1>
+<div class="orbit"><div class="dot"></div><div class="center"><div class="big">SORRY</div><div class="sub">from my heart ♡</div></div></div>
+<div class="count" id="count">01 / 100</div><div class="message" id="msg"></div>
+<div class="note">I won't rush you to forgive me. I'll listen, understand, and show you I can do better. ♡</div>
+<button onclick="nextMessage()">Next sorry ♡</button>
+</main><script>
+const messages = ["I'm truly sorry.", "I never wanted to hurt you.", "I should have listened better.", "My words were careless. I'm sorry.", "I understand why you're upset.", "I take responsibility for my mistake.", "You deserved more patience from me.", "I should have thought before speaking.", "I'm sorry for the argument.", "I value you and your feelings.", "I wish I had handled things calmly.", "I didn't mean to make you feel bad.", "I know saying sorry isn't enough.", "I'll try to do better through my actions.", "Your feelings matter to me.", "I should have understood your side.", "I'm sorry for not listening.", "I let my anger speak. That was wrong.", "I regret the way I reacted.", "You deserved kindness, not harsh words.", "I should have given you space to speak.", "I'm sorry for making things difficult.", "I want to learn from this.", "I won't dismiss how you feel.", "I should have been more thoughtful.", "I'm sorry I didn't communicate well.", "I respect your feelings.", "I wish I could take back those words.", "I was wrong to argue that way.", "I should have stayed calm.", "I'm sorry for upsetting you.", "I care about the trust between us.", "I know I made a mistake.", "I should have chosen my words carefully.", "I'm sorry for being stubborn.", "I want to understand, not argue.", "I should have treated the moment gently.", "I hear you, and I'm sorry.", "I won't make excuses for my behaviour.", "I should have shown more respect.", "I'm sorry for my part in this.", "I hope we can talk when you're ready.", "I'll listen without interrupting.", "I understand an apology takes time.", "I'm sorry for not being considerate.", "I should have handled my emotions better.", "You didn't deserve that reaction.", "I regret making you feel unheard.", "I'm sorry for the misunderstanding.", "I should have asked instead of assuming.", "I want to make things right.", "I'll be more mindful next time.", "I'm sorry I made you worry.", "I should have been more patient.", "I respect whatever time you need.", "I'm sorry for speaking in anger.", "I should have focused on understanding you.", "I know trust is built by actions.", "I'll work on communicating better.", "I'm sorry I didn't see your point.", "I should have been gentler.", "I won't blame you for being upset.", "I accept that I was wrong.", "I'm sorry for the hurt I caused.", "I should have paused before reacting.", "I want to learn and grow from this.", "I'm sorry for being unfair.", "I should have made you feel heard.", "I'll try to be more thoughtful.", "I'm sorry for letting the disagreement grow.", "I value the good between us.", "I should have responded with care.", "I won't repeat this lightly.", "I'm sorry for my tone.", "I should have respected the conversation.", "I understand why my words hurt.", "I want to do better, not just say it.", "I'm sorry I didn't handle it maturely.", "I'll give you room to feel what you feel.", "I should have been honest and calm.", "I'm sorry for making you disappointed.", "I will pay more attention to my actions.", "I should have chosen peace over pride.", "I'm sorry for not understanding sooner.", "I respect your point of view.", "I won't rush you to forgive me.", "I hope my actions can rebuild trust.", "I'm sorry for the way I behaved.", "I should have shown more care.", "I'll remember what this taught me.", "I'm sorry I made this harder.", "I want to listen and understand.", "I know I need to show change.", "I'm sorry, sincerely.", "Thank you for hearing me out.", "Whenever you're ready, I'm here to talk.", "I hope we can move forward with kindness.", "I care, and I'm willing to do better.", "One more time: I'm truly sorry."];
+let i=0;
+function show(){document.getElementById('msg').textContent=messages[i];document.getElementById('count').textContent=String(i+1).padStart(2,'0')+' / 100';}
+function nextMessage(){i=(i+1)%messages.length;show();}
+show();setInterval(nextMessage,2500);
+</script></body></html>
